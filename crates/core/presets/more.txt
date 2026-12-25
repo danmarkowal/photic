@@ -1,0 +1,551 @@
+# More presets. They are listed after the ones in factory.txt, but Randomise does not breed
+# from them: its results were tuned on the original library.
+
+[Cathedral Of Glass | TONAL | Resonators, frozen harmonics and a slow octave above]
+re.mix=.55 re.chord=SEVENTH re.oct=3 re.decay=4 re.bright=.65 re.wide=.9 re.hop=1/1 re.odds=.6 f1.type=SPEC_VERB f1.a=6 f1.b=60% f1.mix=.45 rv.mix=.2
+rv.shim=.35 lfo1>re.bright:.2 lfo1.sync=2_BAR x>re.decay:.3 y>f1.a:.3
+
+[Lantern Notes | TONAL | Warm plucked grains drift up in fifths]
+gr.size=240 gr.rate=9 gr.env=PLUCK gr.harm=FIFTHS gr.spread=19 gr.spray=700 gr.width=1 gr.amp_c=.5 fi.type=LADDER fi.cut=3200 fi.res=.3 lfo1>fi.cut:.15
+lfo1.rate=.1 de.sync=1/4D de.mix=.25 de.ping=1 rv.mix=.25 rv.decay=4 x>gr.rate:.3 y>fi.cut:.25
+
+[Chord Of Dust | TONAL | A tonaliser rings while grains rub it away]
+f1.type=TONALISER f1.a=3 f1.b=75% f1.c=70% f1.mix=.75 gr.size=70 gr.rate=40 gr.mix=.5 gr.width=1 gr.spray=250 gr.harm=OCTAVES gr.spread=12
+chain=FX1,GRAIN rv.mix=.24 rv.decay=3 x>f1.b:.25 y>gr.size:.35
+
+[Robot Lullaby | TONAL | A tiny voice singing a slow tune]
+f1.type=VOCODER f1.a=220 f1.b=4 f1.c=20% f1.shape=STAIR_8 f1.sync=2_BAR f1.amt=.14 f1.snap=SCALE f1.mix=.8 f2.type=ENSEMBLE f2.mix=.5 rv.mix=.3
+rv.decay=4 rv.shim=.2 de.sync=1/8D de.mix=.22 de.ping=1 x>f1.b:.3 y>f1.c:.5
+
+[Tuned Rain Gutter | TONAL | Hits run down a pipe in the right key]
+f1.type=COMB f1.a=330 f1.b=93% f1.c=55% f1.shape=FALL f1.sync=1/2 f1.amt=.22 f1.snap=CHORD f1.mix=.6 f2.type=REFLECT f2.a=35 f2.mix=.35 de.sync=1/16D
+de.mix=.22 de.feed=.5 de.ping=1 rv.mix=.16 x>f1.c:.3 y>f2.a:.4
+
+[Slow Arpeggiator | TONAL | Three voices climb a ladder made from your sound]
+f1.type=PITCH_SHIFT f1.a=0 f1.b=16 f1.c=5% f1.shape=ARP_8 f1.sync=2_BAR f1.amt=.28 f1.snap=CHORD f1.mix=.7 f2.type=HARMONISER f2.a=FIFTHS f2.mix=.4
+rv.mix=.25 rv.decay=3.5 de.sync=1/4 de.mix=.2 de.ping=1 x>f1.b:.3 y>f2.mix:.4
+
+[Glockenspiel Ghost | TONAL | Bright bells follow a step behind]
+ri.mode=FM_SYNTH ri.mix=.4 ri.freq=523 ri.mod=3.5 ri.fm=.3 ri.hop=1/8 ri.range=12 ri.wide=.5 re.mix=.35 re.oct=5 re.decay=.8 re.chord=CHORD
+de.sync=1/8D de.mix=.3 de.feed=.5 de.ping=1 rv.mix=.22 x>ri.fm:.35 y>de.feed:.25
+
+[Hollow Reeds | TONAL | A breathy clarinet choir]
+f1.type=HOLLOW_COMB f1.a=147 f1.b=90% f1.c=45% f1.snap=CHORD f1.shape=STAIR_4 f1.sync=2_BAR f1.amt=.12 f1.mix=.65 f2.type=HOLLOW_COMB f2.a=220 f2.b=88%
+f2.snap=CHORD f2.lane=B f2.mix=.6 mo.type=ENSEMBLE mo.mix=.5 rv.mix=.28 rv.decay=3.5 x>f1.b:.08 y>f1.c:.4
+
+[Music Of Spheres | TONAL | Slow seventh chords orbit your head]
+re.mix=.6 re.chord=SEVENTH re.oct=4 re.decay=5 re.bright=.45 re.wide=1 re.hop=1/2 re.odds=.4 re.glide=300 f1.type=PANNER f1.b=70% f1.c=ROTATE
+f1.shape=SINE f1.sync=1/1 f1.amt=.35 rv.mix=.35 rv.decay=7 rv.mod=.6 x>re.bright:.35 y>re.glide:.4
+
+[Key Change Machine | TONAL | Plucked strings and repeats step through the scale each bar]
+seq1>f1.a:.29 seq1=0,.24,.41,.58 seq1.rate=1/1 f1.type=PITCH_SHIFT f1.a=0 f1.b=18 f1.c=0% f1.snap=SCALE f1.mix=.7 re.mix=.45 re.chord=CHORD re.oct=4 re.decay=.9 re.hop=1/8 re.odds=.5 re.wide=.8
+sh.prob=.4 sh.rate=1/8 sh.size=1/16 sh.repeat=1 sh.shift=.8 sh.pitch=12 sh.stop=0 sh.gate=0 de.sync=1/8D de.mix=.22 de.ping=1 rv.mix=.18 x>re.decay:.3 y>sh.prob:.4
+
+[Held Breath | TONAL | One frozen chord under everything you play]
+gr.freeze=1 gr.size=420 gr.rate=16 gr.pos=80 gr.spray=300 gr.harm=OCTAVES gr.spread=12 gr.width=1 gr.mix=.5 f1.type=TONALISER f1.a=2 f1.b=60% f1.mix=.4
+rv.mix=.3 rv.decay=6 duck=.35 x>gr.size:.3 y>gr.spread:.4
+
+[Hologram Bass | CHROMATIC | A colour bass that flickers between two chords]
+co.mode=COLOR co.notes=NINTH co.hop=1/8 co.odds=.35 co.pure=.65 co.elec=.4 co.wide=.7 co.glide=6 co.floor=90 co.trans=.4 f1.type=TREMOLO f1.a=12
+f1.b=60% f1.shape=STEP_RND f1.sync=1/4 f1.amt=.25 f1.mix=.5 ma.dyn=OTT ma.thr=-20 lowkeep=85 rv.mix=.15 x>co.shift:.3 y>co.elec:.4
+
+[Oil Slick | CHROMATIC | Colours slide over each other like petrol on water]
+co.mode=PRISM co.notes=SIX_NINE co.pure=.7 co.glide=350 co.wide=1 co.sust=.3 co.floor=80 lfo1>co.shift:.24 lfo1.wave=ZIGZAG lfo1.sync=1/1
+mo.type=BARBER mo.mix=.4 mo.rate=.4 mo.depth=.7 lowkeep=75 rv.mix=.22 rv.decay=3 x>co.glide:-.3 y>mo.depth:.3
+
+[Crystal Reese | CHROMATIC | A dark detuned bass with a lit up ceiling]
+co.mode=COLOR co.notes=SEVENTH co.floor=220 co.pure=.5 co.elec=.35 co.wide=.8 co.trans=.3 f1.type=PHASER_DUO f1.shape=SINE f1.sync=1/2 f1.amt=.3
+f1.b=70% f1.mix=.7 cr.type=TUBE cr.drive=10 cr.mix=.45 lowkeep=110 ma.dyn=SQUASH ma.thr=-16 x>co.form:.3 y>cr.drive:.3
+
+[Tearout Aurora | CHROMATIC | Screaming mids forced to sing]
+f1.type=DISTORT f1.a=30 f1.b=DIODE f1.c=9000 f1.mix=.8 co.mode=COLOR co.notes=ELEVENTH co.pure=.4 co.elec=.4 co.wide=.6 co.floor=100 co.trans=.35
+f2.type=FORMANT f2.shape=SWEEP f2.sync=1/4 f2.amt=.5 f2.mix=.55 chain=FX1,COLOR,FX2 lowkeep=90 ma.dyn=OTT ma.thr=-16 x>f1.a:.3 y>co.form:.3
+
+[Chroma Pluck | CHROMATIC | Each hit opens into a short bright chord]
+co.mode=BLOOM co.notes=NINTH co.pure=.75 co.sust=.25 co.wide=.8 co.trans=.8 co.floor=100 f1.type=LADDER_LP f1.a=3200 f1.level=3 f1.b=45% f1.shape=HIT f1.amt=.25
+rv.mix=.2 de.sync=1/8D de.mix=.22 de.ping=1 lowkeep=70 x>f1.a:.3 y>co.sust:.4
+
+[Neon Zipper | CHROMATIC | A chord flanger ripped open every beat]
+f1.type=CHORD_FLANGER f1.a=55% f1.b=94% f1.c=95% f1.shape=SNAP f1.sync=1/4 f1.amt=-.45 f1.mix=.75 cr.type=FOLD cr.drive=12 cr.mix=.5 chain=CRUSH,FX1
+lowkeep=80 ma.dyn=OTT ma.thr=-15 rv.mix=.16 rv.decay=1.5 x>f1.a:.35 y>cr.drive:.35
+
+[Vowel Prism | CHROMATIC | A talking growl split into a rainbow]
+fi.type=VOWEL fi.vow=1 fi.res=.6 lfo1>fi.vow:.4 lfo1.wave=TRI lfo1.sync=1/2 co.mode=PRISM co.notes=NINTH co.pure=.55 co.elec=.35 co.wide=.9 co.floor=90
+chain=FILTER,COLOR lowkeep=85 ma.dyn=OTT ma.thr=-18 rv.mix=.18 x>fi.vow:.4 y>co.shift:.25
+
+[Liquid Neon | CHROMATIC | Notes melt before they change]
+co.mode=COLOR co.notes=SUS co.hop=1/2 co.odds=.9 co.glide=500 co.pure=.8 co.elec=.25 co.sust=.4 co.wide=.9 co.trans=.15 co.floor=70 mo.type=ENSEMBLE
+mo.mix=.45 rv.mix=.28 rv.decay=4 x>co.glide:-.4 y>co.form:.3
+
+[Diamond Gate | CHROMATIC | Colour chopped into a trance rhythm]
+co.mode=COLOR co.notes=NINTH co.pure=.7 co.elec=.4 co.sust=.5 co.wide=.8 co.floor=100 f1.type=RHYTHM_GATE f1.a=TRANCE f1.b=1/16 f1.c=55%
+chain=COLOR,FX1,DELAY,SPACE de.sync=1/8D de.mix=.28 de.feed=.5 de.ping=1 rv.mix=.2 lowkeep=80 x>f1.c:.4 y>co.shift:.3
+
+[Pitched Down Sky | CHROMATIC | Everything an octave lower and twice as wide]
+co.mode=COLOR co.notes=NINTH co.shift=-12 co.form=6 co.pure=.7 co.elec=.45 co.wide=1 co.floor=60 co.trans=.3 f1.type=WIDENER f1.a=70% mo.type=ROTARY
+mo.mix=.35 mo.rate=.8 rv.mix=.3 rv.decay=4.5 x>co.form:.3 y>co.elec:.4
+
+[Alien Alphabet | CHROMATIC | Syllables spelled in chords]
+f1.type=CHORD_VOCODER f1.a=3 f1.shape=STEP_RND f1.sync=1/8 f1.amt=.35 f1.b=-3 f1.c=45% f1.mix=.8 co.mode=SWARM co.notes=SEVENTH co.hop=1/8 co.mix=.4
+co.pure=.6 chain=FX1,COLOR lowkeep=80 ma.dyn=OTT ma.thr=-14 de.sync=1/16D de.mix=.18 de.ping=1 x>f1.b:.35 y>f1.c:.4
+
+[Inverted Growl | CHROMATIC | The harmonics of a bass, upside down]
+co.mode=INVERT co.notes=NINTH co.pure=.6 co.elec=.3 co.wide=.7 co.floor=110 co.glide=20 lfo1>co.shift:.22 lfo1.wave=SIN_FOLD lfo1.sync=1/2 f1.type=ACID
+f1.a=1800 f1.b=60% f1.shape=TRI f1.sync=1/4 f1.amt=.2 f1.mix=.6 lowkeep=100 ma.dyn=OTT ma.thr=-18 x>co.shift:.3 y>f1.a:.25
+
+[Stained Snare | CHROMATIC | Noisy hits turned into short coloured bursts]
+co.mode=COLOR co.notes=TRIAD co.pure=.9 co.sust=.3 co.trans=.9 co.floor=150 co.form=4 f1.type=SPEC_CASCADE f1.a=200 f1.b=20% f1.mix=.4
+f2.type=TRANSIENTS f2.a=60% f2.b=20% f2.mix=.6 rv.mix=.2 rv.decay=1.6 x>co.sust:.4 y>f1.a:.35
+
+[Hyperspace Chord | CHROMATIC | The chord stretches past you and snaps back]
+co.mode=BLOOM co.notes=SIX_NINE co.pure=.7 co.elec=.4 co.wide=1 co.floor=90 lfo1>co.form:.35 lfo1.wave=SWEEP lfo1.sync=1/2 lfo1>co.shift:.2
+f1.type=PING_PONG f1.a=1/16 f1.b=60% f1.mix=.25 lowkeep=80 ma.dyn=OTT ma.thr=-17 rv.mix=.2 x>co.form:.3 y>f1.b:.3
+
+[Quartertone Quartz | CHROMATIC | Clear crystals between the piano keys]
+tonality=.3 re.mix=.55 re.chord=SPREAD re.oct=4 re.decay=2 re.bright=.8 re.hop=1/8 re.odds=.4 re.wide=.9 co.mode=COLOR co.notes=ELEVENTH co.mix=.6
+co.pure=.8 co.wide=.8 rv.mix=.25 rv.decay=3.5 de.sync=1/8T de.mix=.2 de.ping=1 x>tonality:.35 y>re.bright:-.4
+
+[Sidewinder Chord | CHROMATIC | A growl that turns corners in tune]
+f1.type=SELF_FM f1.a=45% f1.b=900 f1.shape=SMOOTH f1.sync=1/4 f1.amt=.25 f1.mix=.7 co.mode=COLOR co.notes=NINTH co.pure=.5 co.elec=.4 co.wide=.6
+co.floor=90 co.glide=60 lfo1>co.shift:.2 lfo1.wave=TRI_FOLD lfo1.sync=1/1 chain=FX1,COLOR lowkeep=85 ma.dyn=OTT ma.thr=-18 rv.mix=.14 x>f1.a:.35
+y>co.shift:.25
+
+[Radio Aurora | ATONAL | Whistles bend across an empty band]
+f1.type=FREQ_SHIFT f1.a=55% f1.b=72% f1.c=35 f1.shape=SMOOTH f1.sync=1/1 f1.amt=.12 f1.mix=.65 f2.type=BRICK_BAND f2.a=1200 f2.b=3 f2.shape=ZIGZAG
+f2.sync=1/1 f2.amt=.18 f2.mix=.6 f3.type=NOISE_BURN f3.a=25% f3.mix=.4 rv.mix=.25 x>f1.a:.3 y>f2.a:.25
+
+[Broken Compass | ATONAL | Every direction is the wrong one]
+tonality=0 sh.prob=.7 sh.rate=1/8 sh.size=1/16 sh.shift=1 sh.pitch=17 sh.flip=.7 sh.stretch=.5 sh.pan=1 f1.type=BARBER_POLE f1.a=-55% f1.b=70%
+f1.mix=.5 rv.mix=.15 x>sh.prob:.3 y>f1.b:.2
+
+[Mosquito Coil | ATONAL | Thin sines circling a hot lamp]
+ri.mode=SHIFT ri.mix=.55 ri.freq=90 ri.fm=.4 ri.mod=5.3 ri.wide=1 lfo1>ri.freq:.2 lfo1.wave=SMOOTH lfo1.rate=1.3 f1.type=SPEC_ROTATE f1.a=70% f1.b=9000
+f1.shape=SINE f1.sync=1/2 f1.amt=.2 f1.mix=.5 rv.mix=.2 x>ri.freq:.3 y>ri.fm:.4
+
+[Gravity Well | ATONAL | Pitch falls in and never comes back]
+f1.type=VARISPEED f1.a=70% f1.b=1/2 f1.c=60 f1.shape=FALL f1.sync=1/2 f1.amt=-.4 f1.mix=.75 f2.type=SPEC_TWIST f2.a=500 f2.b=70% f2.mix=.5 f4.type=VOID
+f4.a=8 f4.mix=.35 x>f1.a:.25 y>f2.b:.3
+
+[Static Orchestra | ATONAL | An ensemble tuned to different planets]
+f1.type=HARMONISER f1.a=CLUSTER f1.b=24 f1.mix=.6 f2.type=FM f2.a=93 f2.b=45% f2.shape=STEP_RND f2.sync=1/8 f2.amt=.3 f2.mix=.6 re.mix=.3
+re.chord=CLUSTER re.decay=1.5 rv.mix=.25 tonality=.2 x>f2.b:.3 y>re.mix:.4
+
+[Paper Strip Choir | ATONAL | Voices torn into thin strips]
+f1.type=SPEC_CORRUPT f1.a=30% f1.b=20% f1.shape=ARP_16 f1.sync=1/1 f1.amt=.2 f1.mix=.8 sp.scramble=.5 sp.rate=1/16 sp.mix=.6 f2.type=SPEC_SHIFT f2.a=3
+f2.b=6% f2.mix=.5 rv.mix=.2 de.sync=1/16D de.mix=.18 de.ping=1 x>sp.scramble:.4 y>f2.b:.25
+
+[Uncanny Hum | ATONAL | A monotone machine that has learned your voice]
+f1.type=ROBOT_WHISPER f1.a=-85% f1.b=5 f1.mix=.45 f1.level=4 f2.type=RING_MOD f2.a=61 f2.b=30% f2.mix=.35 f3.type=ROTARY f3.a=6 f3.mix=.4 rv.mix=.2 lfo1>f1.b:.2
+lfo1.wave=SMOOTH lfo1.sync=1/1 x>f1.b:.35 y>f2.a:.25
+
+[Glacier Teeth | ATONAL | Ice grinding on ice under a lake]
+f1.type=SPEC_STRETCH f1.a=8% f1.b=1/1 f1.c=60% f1.mix=.7 f2.type=SPEC_MIRROR f2.a=350 f2.b=5 f2.mix=.45 f3.type=SPRING f3.a=70% f3.b=65% f3.mix=.4
+rv.mix=.25 rv.decay=5 rv.damp=3500 x>f1.a:.35 y>f2.a:.25
+
+[Short Wave Spirits | ATONAL | Voices from between the stations]
+f1.type=SPEC_LOFI f1.a=60% f1.b=80% f1.c=160 f1.mix=.8 f2.type=FREQ_SHIFT f2.a=-30% f2.b=50% f2.c=120 f2.shape=STEP_RND f2.sync=1/2 f2.amt=.25
+f2.mix=.6 fi.type=BAND fi.cut=1400 fi.res=.3 fi.mix=.7 de.sync=1/4 de.mix=.22 de.ping=1 x>f2.a:.25 y>f1.a:.25
+
+[Tin Foil Storm | ATONAL | Sheets of metal shaken by weather]
+re.mix=.6 re.chord=CLUSTER re.oct=5 re.decay=.35 re.bright=.9 re.hop=1/16 re.odds=.8 re.wide=1 tonality=0 f1.type=REFLECT f1.a=22 f1.b=90%
+f1.shape=SMOOTH f1.sync=1/4 f1.amt=.3 f1.mix=.5 cr.type=ZERO_X cr.drive=8 cr.mix=.25 rv.mix=.18 x>re.decay:.35 y>f1.a:.4
+
+[Wormhole Transit | ATONAL | A tunnel that keeps changing its mind]
+mo.type=BARBER mo.mix=.6 mo.rate=1.4 mo.depth=.9 mo.feed=.8 f1.type=SPEC_SPREAD f1.a=35% f1.b=70% f1.mix=.5 f2.type=PITCH_SHIFT f2.a=0 f2.b=9 f2.c=40%
+f2.shape=TRI f2.sync=2_BAR f2.amt=.3 f2.mix=.5 rv.mix=.28 rv.decay=4 x>mo.rate:.3 y>f1.a:.35
+
+[Lighthouse | DELAY | A slow beam of echo sweeps past]
+de.sync=1/4D de.mix=.42 de.feed=.6 de.ping=.3 de.damp=4500 f1.type=PANNER f1.b=60% f1.shape=SINE f1.sync=1/1 f1.amt=.4 f2.type=LADDER_BP f2.a=1100
+f2.b=30% f2.shape=TRI f2.sync=1/1 f2.amt=.25 f2.mix=.6 chain=DELAY,FX1,FX2 rv.mix=.2 x>de.feed:.2 y>f2.a:.3
+
+[Melting Clocks | DELAY | Echo times droop like warm wax]
+f1.type=TAPE_DELAY f1.a=420 f1.b=62% f1.c=-25% f1.shape=SMOOTH f1.sync=1/2 f1.amt=.14 f1.mix=.5 f2.type=TAPE_DELAY f2.a=180 f2.b=45% f2.shape=TRI
+f2.sync=2_BAR f2.amt=.1 f2.mix=.35 mo.type=TAPE mo.mix=.7 mo.depth=.3 rv.mix=.18 x>f1.b:.2 y>f1.a:.2
+
+[Echo Chameleon | DELAY | Each repeat puts on a new filter]
+de.sync=1/8 de.mix=.45 de.feed=.65 de.ping=1 f1.type=FORMANT f1.shape=STEP_RND f1.sync=1/8 f1.amt=.8 f1.b=70% f1.mix=.8 chain=DELAY,FX1
+rnd1>de.pitch:.25 rnd1.sync=1/2 rnd1.smooth=0 de.pitch_mix=.5 rv.mix=.15 x>de.feed:.2 y>f1.b:.3
+
+[Skimming Stones | DELAY | Bounces that get closer until they sink]
+f1.type=TAPE_DELAY f1.a=260 f1.b=60% f1.shape=BOUNCE f1.sync=1/1 f1.amt=-.2 f1.mix=.5 f2.type=LADDER_LP f2.a=4000 f2.b=20% f2.shape=FALL f2.sync=1/1
+f2.amt=.25 rv.mix=.25 rv.decay=2.5 x>f1.b:.25 y>f2.a:.25
+
+[Reversed Letters | DELAY | Backward echoes climb a scale]
+f1.type=GHOST_DELAY f1.a=1/4 f1.b=50% f1.mix=.5 f2.type=CLIMB_DELAY f2.a=5 f2.b=55% f2.c=1/8 f2.snap=SCALE f2.mix=.35 f3.type=WIDENER f3.a=60%
+rv.mix=.22 rv.decay=3.5 rv.shim=.2 x>f1.b:.3 y>f2.b:.3
+
+[Submarine Sonar | DELAY | One ping, a long dark answer]
+de.sync=1/2 de.mix=.4 de.feed=.7 de.damp=1800 de.low=250 de.pitch=12 de.pitch_mix=.4 de.ping=1 f1.type=SPEC_CASCADE f1.a=500 f1.b=35% f1.c=900
+f1.mix=.5 f4.type=HALL f4.a=6 f4.b=30% f4.mix=.35 x>de.damp:.35 y>f1.a:.3
+
+[Pinball Table | DELAY | Repeats hit every bumper on the way down]
+de.sync=1/16 de.mix=.4 de.feed=.72 de.ping=1 de.stut=.6 de.st_size=.3 de.st_speed=1.5 f1.type=RING_MOD f1.a=520 f1.snap=CHORD f1.shape=ARP_8
+f1.sync=1/2 f1.amt=.2 f1.mix=.35 chain=DELAY,FX1 f2.type=REFLECT f2.a=18 f2.mix=.25 x>de.stut:.4 y>de.feed:.18
+
+[Seven Eighths Late | DELAY | Two delays that refuse to line up]
+f1.type=DELAY f1.a=1/8T f1.b=60% f1.c=20% f1.pan=-.7 f1.mix=.4 f2.type=DELAY f2.a=1/16 f2.b=65% f2.c=-30% f2.pan=.7 f2.lane=B f2.mix=.45 mo.type=PHASER
+mo.mix=.35 mo.rate=.2 mo.feed=.4 rv.mix=.15 x>f1.b:.25 y>f2.b:.22
+
+[Slapback Factory | DELAY | Short tuned repeats stamped out in rows]
+de.sync=FREE de.time=22 de.mix=.4 de.feed=.82 de.ping=.5 de.mod_depth=.08 lfo1>de.time:.08 lfo1.wave=STAIR_4 lfo1.sync=1/1 f1.type=PING_PONG f1.a=1/8
+f1.b=45% f1.mix=.3 cr.type=TUBE cr.drive=7 cr.mix=.35 rv.mix=.12 x>de.time:.2 y>de.feed:.12
+
+[Tidal Echo | DELAY | Echoes swell in and pull back out]
+f1.type=PRISM_DELAY f1.a=220 f1.b=55% f1.c=ZIGZAG f1.mix=.5 f2.type=PUMP f2.a=70% f2.b=1/2 f2.c=30% f3.type=GHOST_DELAY f3.a=1/2 f3.b=35% f3.mix=.35
+chain=FX1,FX3,FX2 rv.mix=.25 rv.decay=4 x>f1.a:.3 y>f2.a:-.5
+
+[Warped Mail | DELAY | Messages bent in the post]
+de.sync=1/8D de.mix=.42 de.feed=.6 de.warp=.8 de.warp_rate=1/2 de.ping=1 de.damp=5500 f1.type=SPEC_SCATTER f1.a=500 f1.b=40% f1.c=1/8 f1.mix=.4
+f2.type=DROPOUT f2.a=30% f2.mix=.5 rv.mix=.15 x>de.warp:.3 y>f1.a:.35
+
+[Binary Stars | WIDE | Two filters orbit each other]
+f1.type=LADDER_BP f1.a=700 f1.b=55% f1.pan=-.85 f1.shape=SINE f1.sync=1/1 f1.amt=.35 f2.type=LADDER_BP f2.a=1500 f2.b=55% f2.pan=.85 f2.lane=B
+f2.shape=SINE f2.sync=1/1 f2.amt=-.35 mo.type=ENSEMBLE mo.mix=.4 rv.mix=.25 de.sync=1/8D de.mix=.2 de.ping=1 mix=.85 x>f1.a:.3 y>f2.a:.3
+
+[Wide Awake | WIDE | Every edge sharpened and pushed outward]
+f1.type=WIDENER f1.a=70% f1.b=18 f1.c=180 f2.type=MULTIBAND f2.a=45% f2.mix=.6 mo.type=CHORUS mo.mix=.4 mo.depth=.6 mo.rate=.6 f3.type=PRISM_DELAY
+f3.a=30 f3.b=25% f3.mix=.35 ma.width=1.05 rv.mix=.15 x>f3.a:.4 y>f2.a:.35
+
+[Stereo Kite | WIDE | A thin line pulled by the wind]
+f1.type=PANNER f1.b=80% f1.c=ROTATE f1.shape=SMOOTH f1.sync=1/2 f1.amt=.6 f2.type=ENSEMBLE f2.a=.4 f2.b=80% f2.mix=.6 gr.mix=.35 gr.size=160 gr.rate=20
+gr.width=1 gr.harm=OCTAVES gr.spread=12 gr.spray=400 rv.mix=.25 x>f1.a:.4 y>gr.mix:.4
+
+[Hall Of Mirrors | WIDE | Reflections of reflections, slightly wrong]
+f1.type=REFLECT f1.a=90 f1.b=80% f1.mix=.5 f2.type=REFLECT f2.a=210 f2.b=60% f2.c=-20% f2.mix=.4 f3.type=PITCH_SHIFT f3.a=12 f3.b=14 f3.mix=.25
+f4.type=HALL f4.a=3 f4.mix=.3 chain=FX1,FX3,FX2,FX4 mo.type=PHASER mo.mix=.3 mo.rate=.1 x>f1.a:.35 y>f3.mix:.35
+
+[Dragonfly | WIDE | Four fast wings beating beside each ear]
+f1.type=TREMOLO f1.a=22 f1.b=75% f1.c=100% f1.shape=SMOOTH f1.sync=1/4 f1.amt=.25 f1.mix=.7 f2.type=HARMONISER f2.a=OCTAVES f2.b=30 f2.c=100%
+f2.mix=.45 f3.type=ROTARY f3.a=4 f3.b=70% f3.mix=.4 rv.mix=.22 rv.decay=2.5 x>f1.a:.3 y>f2.mix:.4
+
+[Tectonic Pan | WIDE | Slices land on opposite shores]
+sh.prob=.8 sh.rate=1/8 sh.size=1/16 sh.pan=1 sh.flip=.8 sh.shift=.5 sh.pitch=12 sh.repeat=.6 f1.type=WIDENER f1.a=70% f2.type=PING_PONG f2.a=1/8
+f2.b=50% f2.mix=.3 rv.mix=.2 rv.decay=2.5 loop=2_BARS x>sh.prob:.35 y>f2.b:.3
+
+[Satellite Drift | WIDE | A small sound in a very large orbit]
+f1.type=HALL f1.a=7 f1.b=50% f1.mix=.45 f2.type=ROTARY f2.a=.5 f2.b=90% f2.mix=.6 f3.type=CLIMB_DELAY f3.a=12 f3.b=50% f3.c=1/4 f3.mix=.25
+chain=FX3,FX1,FX2 lowkeep=120 ma.width=1.3 x>f1.a:.3 y>f3.b:.3
+
+[Double Vision | WIDE | You, and someone a moment behind you]
+f1.type=PITCH_SHIFT f1.a=.12 f1.b=12 f1.c=20% f1.pan=-.9 f1.mix=1 f2.type=PITCH_SHIFT f2.a=-.12 f2.b=15 f2.c=20% f2.pan=.9 f2.lane=B mix=.5 lowkeep=140
+rv.mix=.18 de.sync=1/32 de.mix=.3 de.ping=1 de.feed=.3 f3.type=PANNER f3.shape=SMOOTH f3.sync=1/1 f3.amt=.4 f4.type=SPEC_SPREAD f4.a=20% f4.mix=.4 x>f1.c:.4 y>f2.c:.4
+
+[Parted Sea | WIDE | The middle opens and something shines through]
+f1.type=NOTCHES f1.a=800 f1.b=60% f1.c=5 f1.shape=SINE f1.sync=2_BAR f1.amt=.4 f1.mix=.8 sp.smear=.5 sp.mix=.5 f2.type=WIDENER f2.a=45%
+f3.type=SPEC_VERB f3.a=4 f3.c=100% f3.mix=.35 ma.width=1 x>f1.a:.3 y>sp.smear:.4
+
+[Centrifuge | WIDE | Spun until only the edges remain]
+f1.type=PANNER f1.b=90% f1.c=SPIN_MID f1.shape=RAMP f1.sync=1/4 f1.amt=.8 mo.type=ROTARY mo.mix=.6 mo.rate=8 mo.depth=.8 f2.type=PHASER f2.shape=TRI
+f2.sync=1/2 f2.amt=.3 f2.mix=.6 rv.mix=.2 de.sync=1/16D de.mix=.18 de.ping=1 x>mo.rate:.3 y>f2.b:.15
+
+[Northern Sky | WIDE | Curtains of light on both sides]
+gr.size=380 gr.rate=14 gr.spray=900 gr.width=1 gr.harm=FIFTHS gr.spread=19 gr.env=SWELL gr.mix=.6 mo.type=BARBER mo.mix=.4 mo.rate=.15 mo.depth=.7
+rv.mix=.38 rv.decay=7 rv.shim=.3 ma.width=1.1 lowkeep=90 x>gr.size:.25 y>mo.rate:.3
+
+[Sugar Glass | GRANULAR | Brittle bright grains that snap on contact]
+gr.size=28 gr.rate=38 gr.env=PLUCK gr.pitch=12 gr.harm=CHORD gr.spread=12 gr.spray=150 gr.width=1 gr.time_c=.6 gr.amp_c=.3 f1.type=BELL_EQ f1.a=5200
+f1.b=6 f1.mix=.6 de.sync=1/16D de.mix=.22 de.ping=1 rv.mix=.2 x>gr.size:.4 y>gr.spread:.4
+
+[Swallow Murmur | GRANULAR | A flock that turns all at once]
+gr.size=65 gr.rate=70 gr.spray=300 gr.width=1 gr.harm=SCALE gr.spread=7 lfo1>gr.pitch:.22 lfo1.wave=SMOOTH lfo1.sync=1/2 lfo2>gr.rate:.2 lfo2.wave=TRI
+lfo2.sync=1/1 f1.type=PANNER f1.shape=SMOOTH f1.sync=1/1 f1.amt=.5 rv.mix=.22 x>gr.rate:.25 y>gr.spread:.4
+
+[Time Lapse Garden | GRANULAR | Days of growth in one bar]
+gr.stretch=.6 gr.size=150 gr.rate=30 gr.spray=80 gr.width=.9 gr.harm=OCTAVES gr.spread=12 lfo1>gr.stretch:.2 lfo1.wave=BUILD lfo1.sync=1/1
+f1.type=SPIN_UP f1.a=45% f1.b=1/2 f1.mix=.5 rv.mix=.22 rv.decay=3 x>gr.stretch:.3 y>gr.size:.35
+
+[Crumbs | GRANULAR | A few dry pieces on an empty plate]
+gr.size=60 gr.sync=1/16 gr.env=BLOCK gr.time_c=1 gr.amp_c=.8 gr.spray=600 gr.width=1 gr.harm=CHORD gr.spread=24 f1.type=REFLECT f1.a=14
+f1.mix=.3 de.sync=1/8T de.mix=.2 de.feed=.4 de.ping=1 rv.mix=.1 x>gr.size:.4 y>gr.rate:.35
+
+[Feedback Meadow | GRANULAR | Grains seeded from their own flowers]
+gr.size=130 gr.rate=24 gr.feed=.7 gr.pitch=7 gr.harm=FIFTHS gr.spread=12 gr.spray=260 gr.width=1 gr.mix=.65 fi.type=LADDER fi.cut=4500 fi.res=.2
+chain=GRAIN,FILTER rv.mix=.25 rv.decay=4 x>gr.feed:.15 y>gr.pitch:.2
+
+[Broken Hourglass | GRANULAR | Sand running both ways]
+gr.size=90 gr.rate=35 gr.rev=.5 gr.spray=700 gr.width=1 gr.time_c=.7 seq1>gr.pos:.3 seq1=0,.6,.2,.9,.4,1,.1,.7 seq1.rate=1/8 f1.type=VARISPEED f1.a=50%
+f1.b=1/2 f1.shape=ZIGZAG f1.sync=1/1 f1.amt=.35 f1.mix=.45 rv.mix=.2 x>gr.rev:.5 y>gr.size:.35
+
+[Atom Smasher | GRANULAR | Particles collide faster than you can count]
+gr.size=9 gr.rate=160 gr.spray=30 gr.width=1 gr.time_c=.5 gr.harm=CLUSTER gr.spread=12 rnd1>gr.pitch:.35 rnd1.sync=1/16 rnd1.smooth=0 onset>gr.size:.3
+cr.type=DIODE cr.drive=9 cr.mix=.4 de.sync=1/16D de.mix=.2 de.ping=1 rv.mix=.14 x>gr.size:.4 y>gr.rate:.2
+
+[Woven Light | GRANULAR | Long threads crossing in seventh chords]
+gr.size=520 gr.rate=12 gr.env=HANN gr.harm=SEVENTH gr.spread=24 gr.spray=800 gr.width=1 gr.detune=12 gr.mix=.75 f1.type=ENSEMBLE f1.b=60% f1.mix=.5
+rv.mix=.32 rv.decay=5 rv.low=250 x>gr.spread:.35 y>gr.detune:.4
+
+[Popcorn Physics | GRANULAR | Kernels jump on every hit]
+gr.size=48 gr.rate=11 onset>gr.rate:.45 onset>gr.pitch:.2 gr.env=PLUCK gr.harm=SCALE gr.spread=17 gr.spray=90 gr.width=1 gr.amp_c=.2 f1.type=COMB
+f1.a=440 f1.b=75% f1.snap=CHORD f1.mix=.3 de.sync=1/16 de.mix=.24 de.ping=1 rv.mix=.15 x>gr.spread:.35 y>de.feed:.3
+
+[Cassette Pollen | GRANULAR | Worn tape dust floats in the sun]
+gr.size=200 gr.rate=18 gr.spray=450 gr.detune=25 gr.width=1 gr.mix=.55 f1.type=DROPOUT f1.a=35% f1.b=1/16 f1.c=60% f1.mix=.6 mo.type=TAPE mo.mix=.8
+mo.depth=.45 fi.type=LP_12 fi.cut=5200 rv.mix=.2 x>gr.detune:.4 y>f1.a:.3
+
+[Microscope | GRANULAR | One moment enlarged until it hums]
+gr.stretch=.6 gr.spray=60 gr.size=60 gr.rate=80 gr.width=.8 gr.harm=OCTAVES gr.spread=12 f1.type=PARTIALS f1.a=18 f1.b=40% f1.mix=.35 rnd1>gr.pos:.3
+rnd1.sync=1/4 rnd1.smooth=.2 rv.mix=.24 rv.decay=3 x>gr.size:.35 y>f1.a:-.3
+
+[Bossa Nova Glitch | RHYTHMIC | A clave cut into whatever is playing]
+f1.type=RHYTHM_GATE f1.a=CLAVE f1.b=1/16 f1.c=90% f1.mix=.85 f2.type=FORMANT f2.shape=EUCLID_3 f2.sync=1/2 f2.amt=.5 f2.mix=.6 de.sync=1/8D de.mix=.28 de.feed=.5
+de.ping=1 re.mix=.2 re.decay=.4 rv.mix=.12 chain=FX1,FX2 x>f1.c:.4 y>f2.a:.4
+
+[Gallop Engine | RHYTHMIC | Horses made of filtered noise]
+f1.type=RHYTHM_GATE f1.a=GALLOP f1.b=1/16 f1.c=50% f2.type=NOISE_BURN f2.a=40% f2.b=2200 f2.mix=.5 f3.type=MS-20_LP f3.a=2400 f3.b=65% f3.shape=ARP_8
+f3.sync=1/1 f3.amt=.2 chain=FX2,FX3,FX1,DELAY de.sync=1/16D de.mix=.18 de.ping=1 x>f3.a:.3 y>f2.a:.35
+
+[Off Beat Orchard | RHYTHMIC | Fruit falls between the beats]
+grid.fx1=..xx..xx..xx..xx grid.grain=xx..xx..xx..xx.. f1.type=CHORD_FLANGER f1.a=20% f1.b=85% f1.mix=.6 gr.size=70 gr.rate=32 gr.harm=CHORD
+gr.spread=12 gr.width=1 f3.type=PING_PONG f3.a=1/8 f3.b=50% f3.mix=.3 rv.mix=.14 x>gr.size:.35 y>f1.a:.35
+
+[Five Legged Table | RHYTHMIC | Wobbles in five and stands in four]
+grid.len=20 grid.fx1=x..x.x..x.x..x.x..x. grid.fx2=..x....x....x....x.. f1.type=LADDER_HP f1.a=900 f1.b=60% f2.type=LOOP_BEAT f2.a=1/32 f2.b=1/8
+f3.type=TREMOLO f3.a=9 f3.b=50% f3.mix=.5 re.mix=.25 re.decay=.5 de.sync=1/16D de.mix=.2 de.ping=1 x>f1.a:.3 y>f2.a:.3
+
+[Drum Machine Dream | RHYTHMIC | A sequencer asleep at the pads]
+seq1>fi.cut:.35 seq1=1,.2,.5,.1,.8,.2,.6,.3 seq1.rate=1/16 fi.type=ACID fi.cut=900 fi.res=.7 f1.type=TRANSIENTS f1.a=70% f1.b=-50% f1.mix=.7
+sh.prob=.35 sh.rate=1/8 sh.size=1/32 sh.repeat=1 sh.zip=.4 de.sync=1/8T de.mix=.2 de.ping=1 rv.mix=.1 x>fi.cut:.25 y>sh.prob:.4
+
+[Bouncer | RHYTHMIC | A rubber ball let into the club]
+f1.type=PUMP f1.a=85% f1.b=1/4 f1.c=60% f2.type=GAIN f2.a=-9 f2.shape=BOUNCE f2.sync=1/1 f2.amt=.2 f3.type=COMB f3.a=130 f3.b=82% f3.snap=CHORD
+f3.shape=BOUNCE f3.sync=1/1 f3.amt=.18 f3.mix=.5 de.sync=1/16 de.mix=.2 de.ping=1 rv.mix=.14 x>f3.a:.25 y>f1.a:-.4
+
+[Conveyor Belt | RHYTHMIC | Parts pass at a perfectly even pace]
+f1.type=LOOP_PATTERN f1.a=REGULAR f1.b=1/16 f1.c=1/8 f2.type=RHYTHM_GATE f2.a=SIXTEENTHS f2.b=1/16 f2.c=45% f3.type=PHASER f3.shape=STAIR_8 f3.sync=1/1
+f3.amt=.4 f3.b=75% f3.mix=.6 grid.fx1=....xxxx....xxxx de.sync=1/8D de.mix=.2 de.ping=1 x>f2.c:.4 y>f3.a:.3
+
+[Syncopated Ghosts | RHYTHMIC | Echoes that only haunt the gaps]
+grid.fx4=...x..x....x..x. grid.fx1=x...x...x...x... f4.type=GHOST_DELAY f4.a=1/8 f4.b=55% f4.mix=.6 f1.type=TRANSIENTS f1.a=50% f1.b=-30% f1.mix=.6
+f2.type=ROTARY f2.a=5 f2.mix=.35 duck=.4 rv.mix=.2 rv.decay=2 x>f4.b:.25 y>f2.a:.3
+
+[Tumble Dryer | RHYTHMIC | Buttons and zips going round and round]
+bu.size=125 bu.reps=3 bu.chaos=.5 bu.rev=.3 bu.mix=.6 f1.type=RHYTHM_GATE f1.a=BROKEN f1.b=1/16 f1.c=85% f1.mix=.8 f2.type=REFLECT f2.a=25 f2.b=80% f2.mix=.35
+f3.type=PANNER f3.shape=SINE f3.sync=1/2 f3.amt=.6 loop=2_BARS x>bu.chaos:.4 y>f2.a:.4
+
+[Four Rooms | RHYTHMIC | Each beat happens somewhere else]
+grid.fx1=xxxx............ grid.fx2=....xxxx........ grid.fx3=........xxxx.... grid.fx4=............xxxx f1.type=MS-20_HP f1.a=600 f1.b=55%
+f2.type=HOLLOW_COMB f2.a=196 f2.b=82% f2.snap=CHORD f2.mix=.6 f3.type=DECIMATE f3.a=6000 f3.b=20% f3.mix=.7 f4.type=LOFI_VERB f4.a=.8 f4.b=60%
+f4.mix=.5 x>f1.a:.3 y>f3.a:.3
+
+[Trance Gatecrasher | RHYTHMIC | A classic gate with the wrong guest list]
+f1.type=RHYTHM_GATE f1.a=TRANCE f1.b=1/16 f1.c=80% f1.mix=.85 rnd1>f1.a:.5 rnd1.sync=1/1 rnd1.smooth=0 f2.type=PHASER f2.shape=TRI f2.sync=2_BAR f2.amt=.35
+f2.mix=.6 f3.type=HALL f3.a=2.5 f3.mix=.3 chain=FX3,FX2,FX1,DELAY de.sync=1/8D de.mix=.25 de.ping=1 x>f1.c:.4 y>f2.b:.1
+
+[Broken Escalator | STUTTER | Steps that climb, stall and climb again]
+f1.type=LOOP_PATTERN f1.a=CLIMB f1.b=1/16 f1.c=1/4 f2.type=LADDER_LP f2.a=2600 f2.b=45% f2.shape=BUILD f2.sync=1/2 f2.amt=.25 grid.fx1=....xxxx..xxxxxx
+de.sync=1/16D de.mix=.18 de.ping=1 rv.mix=.12 x>f1.b:.3 y>f2.a:.25
+
+[Morse Machine Gun | STUTTER | Tight bursts in long and short]
+sh.prob=.7 sh.rate=1/8 sh.size=1/64 sh.vary=.7 sh.repeat=1 sh.zip=.6 sh.gate=.5 sh.reverse=.1 sh.shift=.2 sh.jump=0 sh.stop=0 sh.pan=.6 f1.type=DISTORT
+f1.a=10 f1.b=TUBE f1.mix=.4 de.sync=1/8D de.mix=.15 de.ping=1 rv.mix=.08 x>sh.prob:.3 y>sh.zip:.4
+
+[Skipping Rope | STUTTER | Always one loop ahead of your feet]
+bu.size=94 bu.reps=2 bu.ratio=1 bu.jump=7 bu.chaos=.25 lfo1>bu.size:.2 lfo1.wave=ZIGZAG lfo1.sync=1/1 bu.mix=.8 f1.type=TRANSIENTS f1.a=50% f1.b=-20%
+f1.mix=.5 de.sync=1/16 de.mix=.18 de.ping=1 rv.mix=.12 x>bu.size:.25 y>bu.jump:.4
+
+[Glottal Stop | STUTTER | Consonants caught in the throat]
+f1.type=LOOP_TONE f1.a=55 f1.b=1/8 f1.c=25% f1.shape=RATCHET f1.sync=1/2 f1.amt=.2 f1.snap=CHORD f2.type=FORMANT f2.shape=STEP_RND f2.sync=1/8
+f2.amt=.6 f2.mix=.7 grid.fx1=..xx....x.xx..x. rv.mix=.12 de.sync=1/8D de.mix=.16 de.ping=1 x>f1.a:.2 y>f2.c:.3
+
+[Rewind Selecta | STUTTER | Pull it back and drop it again]
+sh.prob=.6 sh.rate=1/2 sh.size=1/8 sh.stop=.7 sh.reverse=1 sh.spin=.8 sh.scratch=.5 sh.repeat=.3 sh.shift=0 sh.jump=0 f1.type=TAPE_STOP f1.a=60%
+f1.b=1/4 f1.c=50% grid.fx1=............xxxx grid.len=16 de.sync=1/8D de.mix=.2 de.ping=1 rv.mix=.12 x>sh.prob:.4 y>f1.a:.3
+
+[Loading Bar | STUTTER | Ninety nine percent for ever]
+f1.type=LOOP_BEAT f1.a=1/16 f1.b=1/2 f1.shape=BUILD f1.sync=1/2 f1.amt=.35 f2.type=STEEP_HP f2.a=180 f2.b=30% f2.shape=RAMP f2.sync=1/1 f2.amt=.3
+f3.type=BIT_CRUSH f3.a=9 f3.mix=.4 grid.fx1=........xxxxxxxx rv.mix=.1 x>f1.a:.25 y>f2.a:.25
+
+[Double Take | STUTTER | Every idea said twice, the second time backwards]
+f1.type=LOOP_PATTERN f1.a=TWO_REV f1.b=1/8 f1.c=1/2 f2.type=PITCH_SHIFT f2.a=0 f2.b=20 f2.shape=EUCLID_3 f2.sync=1/1 f2.amt=.25 f2.snap=SCALE f2.mix=.5
+rv.mix=.14 de.sync=1/8T de.mix=.18 de.ping=1 x>f1.b:.3 y>f2.b:.3
+
+[Hiccup Waltz | STUTTER | Three little trips around the floor]
+sh.rate=1/4T sh.prob=.75 sh.size=1/16T sh.repeat=1 sh.flip=.8 sh.zip=.3 sh.shift=.4 sh.pitch=12 sh.gate=0 sh.stop=0 sh.jump=.2 sh.pan=.5
+f1.type=LADDER_BP f1.a=1300 f1.b=30% f1.shape=TRI f1.sync=1/2T f1.amt=.25 f1.mix=.5 rv.mix=.16 x>sh.prob:.35 y>f1.a:.25
+
+[Cut Copy Paste | STUTTER | The clipboard is full of old syllables]
+f1.type=SHUFFLE f1.a=65% f1.b=1/16 f1.c=8 f2.type=CD_SKIP f2.a=45% f2.b=60 f2.c=15% f2.mix=.8 f3.type=REVERSE f3.a=1/8 f3.b=1 grid.fx2=..x..x....x..x..
+grid.fx3=......xx......xx loop=2_BARS rv.mix=.1 x>f1.a:.3 y>f2.b:.3
+
+[Elastic Loop | STUTTER | Repeats that stretch like chewing gum]
+sh.prob=.65 sh.rate=1/4 sh.size=1/16 sh.stretch=1 sh.flip=.5 sh.repeat=.3 sh.reverse=.2 sh.shift=.3 sh.jump=0 sh.zip=0 sh.gate=0 f1.type=STRETCH
+f1.a=20% f1.b=1/4 f1.c=22 grid.fx1=............xxxx mo.type=PHASER mo.mix=.3 mo.feed=.5 rv.mix=.15 x>sh.prob:.4 y>f1.c:.3
+
+[Arcade Continue | STUTTER | Insert coin before the loop runs out]
+f1.type=LOOP_TONE f1.a=65 f1.b=1/4 f1.c=15% f1.shape=ARP_16 f1.sync=1/1 f1.amt=.2 f1.snap=SCALE f2.type=DECIMATE f2.a=9000 f2.b=10% f2.c=20% f2.mix=.7
+f3.type=PING_PONG f3.a=1/16 f3.b=45% f3.mix=.25 grid.fx1=x..xx.xxx..xxxxx x>f1.a:.2 y>f2.a:.3
+
+[Cloud Compiler | SPECTRAL | Harmonics sorted, spread and frozen in piles]
+sp.freeze=.5 sp.rate=1/8 sp.smear=.4 f1.type=SPEC_SPREAD f1.a=30% f1.b=40% f1.mix=.5 f2.type=PARTIALS f2.a=30 f2.b=50% f2.mix=.6 rv.mix=.22 rv.decay=3
+x>sp.freeze:.4 y>f1.a:.35
+
+[Aurora Scanner | SPECTRAL | A narrow window slides over a wide sky]
+f1.type=BRICK_BAND f1.a=1000 f1.b=2.5 f1.shape=TRI f1.sync=1/1 f1.amt=.3 f1.mix=.75 f2.type=SPEC_VERB f2.a=5 f2.b=55% f2.c=100% f2.mix=.45 de.sync=1/8D
+de.mix=.2 de.ping=1 x>f1.a:.3 y>f2.a:.35
+
+[Dead Pixel Choir | SPECTRAL | Voices with squares missing]
+sp.gate=.5 sp.crumble=.4 sp.rate=1/16 f1.type=SPEC_LOFI f1.a=45% f1.b=30% f1.c=60 f1.mix=.7 f2.type=ENSEMBLE f2.mix=.4 rv.mix=.2 de.sync=1/16D
+de.mix=.16 de.ping=1 x>sp.gate:.3 y>f1.a:.35
+
+[Elastic Spectrum | SPECTRAL | The harmonics are pulled apart and let go]
+sp.stretch=0 lfo1>sp.stretch:.22 lfo1.wave=SIN_DEC lfo1.sync=1/2 sp.smear=.25 f1.type=SPEC_SHIFT f1.a=0 f1.shape=SNAP_2 f1.sync=1/1 f1.amt=.2
+f1.snap=CHORD f1.mix=.5 rv.mix=.2 x>sp.stretch:.25 y>sp.smear:.45
+
+[Prism Break | SPECTRAL | The colours escape one at a time]
+f1.type=SPEC_SCATTER f1.a=900 f1.b=45% f1.c=1/8 f1.shape=STEP_RND f1.sync=1/4 f1.amt=.25 f1.mix=.7 f2.type=PRISM_DELAY f2.a=90 f2.b=35% f2.c=RANDOM
+f2.mix=.4 rv.mix=.18 x>f1.a:.3 y>f2.a:.35
+
+[Whisper Network | SPECTRAL | The words are gone, the breath stays]
+f1.type=ROBOT_WHISPER f1.a=85% f1.b=0 f1.mix=.6 f2.type=SPEC_SMEAR f2.a=1 f2.b=60% f2.mix=.45 f3.type=PANNER f3.shape=SMOOTH f3.sync=1/2 f3.amt=.5
+rv.mix=.25 rv.decay=3 x>f1.b:.3 y>f2.a:.35
+
+[Tone Surgeon | SPECTRAL | Removes the hits, keeps the ring]
+f1.type=TONE_OR_HIT f1.a=-95% f1.b=70% f2.type=SPEC_STRETCH f2.a=30% f2.b=1/2 f2.c=15% f2.mix=.6 f3.type=TONALISER f3.a=3 f3.b=50% f3.mix=.35
+rv.mix=.22 rv.decay=3.5 x>f2.a:.35 y>f3.mix:.5
+
+[Laser Harp | SPECTRAL | Bright beams plucked in the chord]
+f1.type=SPEC_CASCADE f1.a=260 f1.b=50% f1.c=2000 f1.mix=.65 re.mix=.45 re.chord=CHORD re.oct=4 re.decay=1.5 re.bright=.75 re.hop=1/8 re.odds=.4
+re.wide=.8 chain=FX1,RESON de.sync=1/8D de.mix=.2 de.ping=1 rv.mix=.18 x>f1.a:.35 y>re.decay:.3
+
+[Folded Map | SPECTRAL | High roads and low roads trade places]
+f1.type=SPEC_ROTATE f1.a=35% f1.b=5000 f1.shape=STAIR_4 f1.sync=1/1 f1.amt=.3 f1.mix=.7 sp.shift=.1 sp.smear=.3 sp.mix=.5 f2.type=CHORD_FLANGER
+f2.b=80% f2.mix=.35 rv.mix=.2 x>f1.a:.3 y>f2.a:.4
+
+[Codec Ghost | SPECTRAL | What the compression threw away]
+f1.type=SPEC_CORRUPT f1.a=60% f1.b=60% f1.mix=.55 f2.type=SPEC_LOFI f2.a=35% f2.b=20% f2.c=100 f2.mix=.6 f3.type=MULTIBAND f3.a=50% f3.mix=.6
+f4.type=HALL f4.a=2 f4.mix=.25 x>f1.b:.35 y>f2.a:.4
+
+[Liquid Mirror | SPECTRAL | The reflection moves when you do not]
+f1.type=SPEC_MIRROR f1.a=900 f1.b=6 f1.shape=SMOOTH f1.sync=1/1 f1.amt=.2 f1.mix=.5 sp.smear=.7 sp.mix=.55 mo.type=ENSEMBLE mo.mix=.4 rv.mix=.3
+rv.decay=4.5 rv.mod=.7 x>f1.a:.25 y>sp.smear:.25
+
+[Moss On Servers | TEXTURE | Soft green noise over a cold machine]
+f1.type=NOISE_BURN f1.a=35% f1.b=1600 f1.c=15% f1.mix=.6 gr.mix=.45 gr.size=260 gr.rate=18 gr.width=1 gr.spray=600 gr.harm=FIFTHS gr.spread=12
+fi.type=LADDER fi.cut=2600 fi.res=.2 rv.mix=.3 rv.decay=4 x>f1.b:.3 y>gr.size:.3
+
+[Lunar Dust | TEXTURE | Weightless powder settles for minutes]
+gr.size=80 gr.rate=45 gr.spray=1200 gr.width=1 gr.time_c=1 gr.amp_c=.7 gr.mix=.6 f4.type=VOID f4.a=14 f4.b=60% f4.c=85% f4.mix=.45 lowkeep=90
+mo.type=ENSEMBLE mo.mix=.3 x>gr.size:.35 y>f4.b:.35
+
+[Night Bus | TEXTURE | Warm light, wet windows, a low engine]
+f1.type=OCTAVER f1.a=40% f1.b=20% f1.c=0% f1.mix=.4 mo.type=TAPE mo.mix=.8 mo.depth=.35 fi.type=LP_12 fi.cut=2800 fi.res=.15 lfo1>fi.cut:.12
+lfo1.wave=SMOOTH lfo1.sync=1/1 f2.type=DROPOUT f2.a=20% f2.mix=.4 rv.mix=.28 rv.decay=3.5 rv.damp=4000 x>fi.cut:.25 y>mo.depth:.35
+
+[Kelp Forest | TEXTURE | Long slow shapes sway in the dark]
+f1.type=SPEC_SMEAR f1.a=5 f1.b=35% f1.mix=.6 f2.type=PHASER f2.a=500 f2.b=70% f2.shape=SINE f2.sync=4_BAR f2.amt=.35 f2.mix=.6 re.mix=.25 re.decay=4
+re.oct=2 re.bright=.35 rv.mix=.3 rv.decay=6 x>f1.a:.25 y>re.bright:.4
+
+[Radio Silence | TEXTURE | The hum left after everyone logs off]
+f1.type=PARTIALS f1.a=8 f1.b=75% f1.mix=.6 f2.type=NOISE_BURN f2.a=30% f2.b=5000 f2.c=30% f2.mix=.5 f3.type=TREMOLO f3.a=.6 f3.b=50% f3.mix=.6
+f4.type=HALL f4.a=8 f4.b=40% f4.mix=.45 x>f1.a:-.3 y>f3.a:.35
+
+[Copper Clouds | TEXTURE | Metallic weather in no hurry]
+re.mix=.5 re.chord=SPREAD re.oct=4 re.decay=6 re.bright=.6 re.wide=1 re.glide=800 re.hop=1/1 re.odds=.8 f1.type=SPRING f1.a=35% f1.b=65% f1.c=30%
+f1.mix=.3 gr.mix=.3 gr.size=400 gr.width=1 rv.mix=.3 rv.decay=5 x>re.bright:.3 y>f1.mix:.4
+
+[Paper Lanterns | TEXTURE | Small lights float up out of tune]
+f1.type=CLIMB_DELAY f1.a=7 f1.b=70% f1.c=1/2 f1.snap=SCALE f1.mix=.4 gr.size=300 gr.rate=10 gr.env=SWELL gr.detune=30 gr.width=1 gr.spray=700 gr.mix=.5
+mo.type=TAPE mo.mix=.6 mo.depth=.35 rv.mix=.32 rv.decay=5 x>gr.detune:.35 y>f1.b:.2
+
+[Basement Tide | TEXTURE | Something large is breathing under the floor]
+f1.type=HALF_TIME f1.a=1/2 f1.b=2_BAR f1.c=50% f1.mix=.6 f2.type=LADDER_LP f2.a=900 f2.b=35% f2.shape=SINE f2.sync=1/1 f2.amt=.2 f4.type=VOID f4.a=7
+f4.b=25% f4.mix=.4 ma.low=2 x>f2.a:.3 y>f4.a:.3
+
+[Frost Pattern | TEXTURE | Thin lines grow across the glass]
+gr.size=45 gr.rate=28 gr.env=PLUCK gr.pitch=12 gr.harm=FIFTHS gr.spread=19 gr.spray=900 gr.width=1 gr.mix=.5 f1.type=SPEC_VERB f1.a=8 f1.b=70%
+f1.c=100% f1.mix=.5 f2.type=STEEP_HP f2.a=350 f2.b=10% f2.mix=.8 lowkeep=100 x>gr.rate:.3 y>f1.a:.3
+
+[Generator Room | TEXTURE | Coils singing behind a steel door]
+f1.type=ROTARY f1.a=14 f1.b=70% f1.c=35% f1.mix=.5 re.mix=.45 re.chord=OCTAVES re.oct=2 re.decay=3 re.bright=.4 f2.type=REFLECT f2.a=45 f2.b=90%
+f2.mix=.4 f4.type=LOFI_VERB f4.a=1.6 f4.b=75% f4.mix=.35 x>re.bright:.35 y>f1.a:.25
+
+[Slow Shutter | TEXTURE | Moving lights smeared into ribbons]
+sp.smear=.85 sp.freeze=.3 sp.rate=1/2 sp.mix=.65 f1.type=BARBER_POLE f1.a=15% f1.b=60% f1.mix=.4 f2.type=PANNER f2.shape=SINE f2.sync=1/1 f2.amt=.4
+rv.mix=.32 rv.decay=6 rv.shim=.2 x>sp.freeze:.4 y>f1.a:.25
+
+[Molten Vinyl | DESTROY | The groove bubbles under the needle]
+f1.type=DISTORT f1.a=22 f1.b=FUZZ f1.c=6000 f1.mix=.65 f2.type=CD_SKIP f2.a=40% f2.b=80 f2.c=30% mo.type=TAPE mo.mix=1 mo.depth=.55 f3.type=DROPOUT
+f3.a=35% f3.c=70% f3.mix=.6 lowkeep=60 x>f1.a:.3 y>f3.a:.3
+
+[Angle Grinder | DESTROY | Sparks at sixteen notes a bar]
+f1.type=DISTORT f1.a=28 f1.b=PINCH f1.c=12000 f1.shape=GATE_8 f1.sync=1/2 f1.amt=.3 f1.mix=.75 f2.type=COMB f2.a=880 f2.b=78% f2.c=90% f2.shape=RAMP
+f2.sync=1/8 f2.amt=.1 f2.mix=.4 f3.type=SQUASH f3.a=60% f3.mix=.7 lowkeep=80 x>f1.a:.25 y>f2.a:.25
+
+[Bit Reactor | DESTROY | Resolution collapses in time with the bar]
+f1.type=BIT_CRUSH f1.a=6 f1.b=CLIPPED f1.c=14000 f1.shape=STAIR_8 f1.sync=1/1 f1.amt=.3 f1.mix=.8 cr.type=BITWISE cr.drive=10 cr.mix=.35
+f2.type=MS-20_LP f2.a=3500 f2.b=60% f2.shape=TRI f2.sync=1/2 f2.amt=.2 lowkeep=70 rv.mix=.08 x>f1.a:.35 y>f2.a:.25
+
+[Wrecking Ball | DESTROY | Swings low, then takes the wall]
+f1.type=OCTAVER f1.a=60% f1.b=40% f1.c=20% f1.mix=.5 f2.type=OVERKILL f2.a=65% f2.b=65% f2.shape=SQUARE f2.sync=1/2 f2.amt=.25 f3.type=TRANSIENTS
+f3.a=60% f3.b=20% f3.mix=.7 f4.type=REFLECT f4.a=120 f4.mix=.25 x>f2.b:.35 y>f1.c:.5
+
+[Acid Bath | DESTROY | Resonance eats through the casing]
+f1.type=ACID f1.a=700 f1.b=85% f1.c=80% f1.shape=ARP_16 f1.sync=1/1 f1.amt=.28 cr.type=SHRED cr.drive=16 cr.mix=.5 cr.tone=8000 f2.type=DISTORT f2.a=12
+f2.b=HARD f2.mix=.4 de.sync=1/16D de.mix=.15 de.ping=1 lowkeep=70 x>f1.a:.3 y>cr.drive:.3
+
+[Signal Abuse | DESTROY | Modulated by itself until it confesses]
+f1.type=SELF_FM f1.a=75% f1.b=500 f1.c=40% f1.shape=SIN_FOLD f1.sync=1/2 f1.amt=.2 f1.mix=.8 cr.type=RECTIFY cr.drive=14 cr.mix=.5 f2.type=LADDER_LP
+f2.a=5000 f2.b=50% f2.c=50% ma.dyn=OVERKILL ma.thr=-14 lowkeep=80 x>f1.a:.2 y>f1.b:.3
+
+[Chainsaw Lullaby | DESTROY | Rough teeth, a tune underneath]
+cr.type=CHEBY cr.drive=20 cr.mix=.65 cr.tone=7500 re.mix=.45 re.chord=CHORD re.decay=1.2 re.oct=3 re.hop=1/4 re.odds=.5 f1.type=DISTORT f1.a=16
+f1.b=SHRED f1.mix=.4 chain=CRUSH,RESON,FX1 ma.dyn=SQUASH ma.thr=-16 rv.mix=.12 lowkeep=70 x>cr.drive:.3 y>re.mix:.4
+
+[Dirty Telemetry | DESTROY | Numbers from a probe that hit something]
+f1.type=DATA_BEND f1.a=55% f1.b=6 f1.c=3 f1.shape=STEP_RND f1.sync=1/16 f1.amt=.35 f1.mix=.75 f2.type=DECIMATE f2.a=8000 f2.b=40% f2.shape=SMOOTH
+f2.sync=1/4 f2.amt=.25 f2.mix=.7 fi.type=BAND fi.cut=1800 fi.res=.25 fi.mix=.5 de.sync=1/16 de.mix=.15 de.ping=1 lowkeep=70 x>f1.a:.25 y>f2.a:.3
+
+[Red Line | DESTROY | Pushed past every meter in the studio]
+f1.type=MAXIMISE f1.a=16 f1.b=60 cr.type=OVERKILL cr.drive=18 cr.mix=.6 cr.tone=10000 f2.type=PHASER f2.b=80% f2.shape=SINE f2.sync=1/2 f2.amt=.3
+f2.mix=.45 f3.type=PUMP f3.a=60% f3.b=1/4 lowkeep=60 x>cr.drive:.3 y>f2.a:.25
+
+[Burnt Circuit Bend | DESTROY | A toy keyboard dropped in the bath]
+f1.type=PITCH_SHIFT f1.a=0 f1.b=60 f1.c=60% f1.shape=STEP_RND f1.sync=1/8 f1.amt=.4 f1.mix=.7 cr.type=STAIRS cr.drive=14 cr.mix=.5 cr.rate=6
+f2.type=LOFI_VERB f2.a=.5 f2.b=55% f2.c=80% f2.mix=.35 lowkeep=60 x>f1.c:.35 y>cr.drive:.35
+
+[Tesla Tantrum | DESTROY | Arcs jump on every hit]
+f1.type=NOISE_BURN f1.a=70% f1.b=6000 f1.c=100% f1.shape=HIT f1.amt=.3 f1.mix=.7 cr.type=DIODE cr.drive=22 cr.mix=.6 f2.type=SPEC_CASCADE f2.a=140
+f2.b=40% f2.c=4000 f2.mix=.45 f3.type=GATE f3.a=-34 f3.b=60 f3.mix=.8 lowkeep=70 x>cr.drive:.3 y>f2.a:.35
+
+[Morning Haze | SUBTLE | Sunlight through a dusty window]
+mix=.5 f1.type=SPEC_SMEAR f1.a=1.5 f1.b=25% f1.mix=.5 mo.type=ENSEMBLE mo.mix=.35 f2.type=TILT_EQ f2.a=2.5 f2.mix=.5 rv.mix=.25 rv.decay=2.8
+lowkeep=180 x>f1.a:.3 y>mo.mix:.4
+
+[Second Glance | SUBTLE | A quiet backwards echo you might have imagined]
+mix=.5 f1.type=GHOST_DELAY f1.a=1/4 f1.b=30% f1.c=-20% f1.mix=.5 f2.type=WIDENER f2.a=45% duck=.5 rv.mix=.2 rv.decay=2 lowkeep=200 x>f1.b:.4 y>f2.a:.4
+
+[Silver Lining | SUBTLE | A thin tuned gleam above the sound]
+mix=.4 f1.type=HARMONISER f1.a=OCTAVES f1.b=18 f1.c=100% f1.mix=.6 f2.type=STEEP_HP f2.a=900 f2.b=5% f2.c=2 f3.type=SPEC_VERB f3.a=3 f3.c=100%
+f3.mix=.5 lowkeep=300 x>f3.a:.35 y>f1.mix:.35
+
+[Loose Thread | SUBTLE | One slice in eight comes undone]
+sh.prob=.22 sh.rate=1/8 sh.size=1/32 sh.repeat=1 sh.reverse=.5 sh.flip=.5 sh.stretch=.4 sh.shift=0 sh.stop=0 sh.gate=0 sh.jump=.1 sh.smooth=6 sh.mix=.8
+f4.type=PING_PONG f4.a=1/8 f4.b=35% f4.mix=.15 rv.mix=.08 x>sh.prob:.4 y>f4.mix:.3
+
+[Velvet Room | SUBTLE | Soft walls close by]
+mix=.55 f1.type=REFLECT f1.a=40 f1.b=70% f1.c=-30% f1.mix=.35 f4.type=HALL f4.a=1.2 f4.b=45% f4.mix=.3 cr.type=TUBE cr.drive=4 cr.mix=.35 cr.tone=9000
+lowkeep=120 x>f1.a:.35 y>f4.a:.35
+
+[Drifting Tuning | SUBTLE | Slightly seasick, in a good way]
+mix=.6 mo.type=TAPE mo.mix=1 mo.depth=.22 mo.rate=.5 f1.type=PITCH_SHIFT f1.a=.08 f1.b=10 f1.c=25% f1.mix=.35 f2.type=DROPOUT f2.a=10% f2.c=25%
+f2.mix=.35 rv.mix=.1 lowkeep=90 x>mo.depth:.35 y>f1.c:.4
+
+[Soft Machinery | SUBTLE | A polite rhythm behind the curtain]
+mix=.45 f1.type=TREMOLO f1.a=8 f1.b=55% f1.c=70% f1.mix=.6 f2.type=LADDER_LP f2.a=4500 f2.b=25% f2.shape=EUCLID_5 f2.sync=1/2 f2.amt=.18
+f3.type=PING_PONG f3.a=1/16 f3.b=35% f3.mix=.25 lowkeep=160 x>f1.b:.35 y>f2.a:.2
+
+[Halo Lamp | SUBTLE | A ring of soft notes around the source]
+mix=.4 re.mix=.8 re.chord=FIFTHS re.oct=4 re.decay=2 re.bright=.5 re.wide=1 mo.type=CHORUS mo.mix=.35 rv.mix=.3 rv.decay=3.5 rv.shim=.15 lowkeep=220
+x>re.decay:.3 y>re.bright:.3
+
+[Margin Notes | SUBTLE | Tiny comments left at the sides]
+mix=.45 gr.size=55 gr.rate=5 onset>gr.rate:.25 gr.env=PLUCK gr.harm=CHORD gr.spread=12 gr.spray=400 gr.width=1 gr.amp_c=.6 f1.type=REFLECT f1.a=30
+f1.mix=.3 de.sync=1/8D de.mix=.25 de.feed=.35 de.ping=1 lowkeep=200 x>gr.rate:.3 y>gr.spread:.4
+
+[Glow In The Dark | SUBTLE | Details rise when it gets quiet]
+mix=.55 f1.type=MULTIBAND f1.a=40% f1.b=90 f1.mix=.5 duck=.6 f4.type=HALL f4.a=3 f4.b=55% f4.mix=.35 f2.type=ENSEMBLE f2.b=35% f2.mix=.3 lowkeep=130
+x>f4.a:.3 y>f1.a:.35
+
+[Turned Corner | SUBTLE | Every two bars the light changes]
+mix=.6 f1.type=PHASER_DUO f1.a=900 f1.b=40% f1.shape=STAIR_4 f1.sync=4_BAR f1.amt=.3 f1.mix=.6 f2.type=TILT_EQ f2.a=0 f2.shape=SMOOTH f2.sync=2_BAR
+f2.amt=.12 rv.mix=.14 de.sync=1/8D de.mix=.12 de.ping=1 lowkeep=110 x>f1.b:.3 y>f2.a:.2

@@ -1,0 +1,8 @@
+[package]
+name = "photic_ui"
+version.workspace = true
+edition.workspace = true
+description = "PHOTIC's interface, drawn on a small software pixel canvas"
+
+[dependencies]
+photic_core = { path = "../core" }

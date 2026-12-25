@@ -1,0 +1,39 @@
+[package]
+name = "photic"
+version.workspace = true
+edition.workspace = true
+description = "PHOTIC, an uber glitch generator"
+
+[lib]
+crate-type = ["cdylib", "lib"]
+
+[features]
+default = []
+# `cargo run --release -p photic --features standalone --bin photic-standalone`
+standalone = ["nih_plug/standalone"]
+
+[[bin]]
+name = "photic-standalone"
+path = "src/main.rs"
+required-features = ["standalone"]
+
+[dependencies]
+photic_core = { path = "../core" }
+photic_ui = { path = "../ui" }
+nih_plug = { workspace = true }
+# The revision nih_plug's own editors use.
+baseview = { git = "https://github.com/RustAudio/baseview.git", rev = "9a0b42c09d712777b2edb4c5e0cb6baf21e988f0", features = ["opengl"] }
+raw-window-handle = "0.5"
+keyboard-types = { version = "0.6", default-features = false }
+glow = "0.16"
+
+[target.'cfg(target_os = "macos")'.dependencies]
+objc = "0.2"
+
+[[test]]
+name = "resize"
+harness = false
+
+[lints.rust]
+# Checked inside objc's macros.
+unexpected_cfgs = { level = "warn", check-cfg = ['cfg(feature, values("cargo-clippy"))'] }
