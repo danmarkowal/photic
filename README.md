@@ -3,9 +3,27 @@
 A glitch effect that turns simple sounds into evolving ones, from fully in key to fully atonal.
 VST3 and CLAP, written in Rust with [NIH-plug](https://github.com/robbert-vdh/nih-plug).
 
-    ./install.sh      # builds and installs for the current user (macOS)
+## Download and install (macOS)
 
-In Ableton Live: Settings > Plug-Ins, switch on "Use VST3 Plug-In System Folders", rescan.
+1. Download [photic-macos.zip](https://github.com/danmarkowal/photic/releases/latest/download/photic-macos.zip),
+   the latest build for Apple Silicon and Intel Macs. Earlier builds are on the
+   [Releases page](https://github.com/danmarkowal/photic/releases).
+2. Double-click the zip if your browser has not unpacked it already. You get a folder with
+   `PHOTIC.vst3` and `PHOTIC.clap`. Ableton Live uses the VST3.
+3. Quit your DAW. In Finder, choose Go > Go to Folder, enter `~/Library/Audio/Plug-Ins/VST3`, and
+   move `PHOTIC.vst3` there, replacing any older copy. The CLAP goes in `~/Library/Audio/Plug-Ins/CLAP`.
+4. The plugin is not notarised by Apple, so macOS blocks a downloaded copy. Allow it in Terminal:
+
+       xattr -dr com.apple.quarantine ~/Library/Audio/Plug-Ins/VST3/PHOTIC.vst3
+
+   For the CLAP, do the same with `~/Library/Audio/Plug-Ins/CLAP/PHOTIC.clap`.
+5. In Ableton Live: Settings > Plug-Ins, switch on "Use VST3 Plug-In System Folders", rescan.
+
+Every change to the plugin on `main` is built by GitHub Actions and published as a new release.
+
+To build and install it yourself, for the current user:
+
+    ./install.sh
 
 ## Using it
 
